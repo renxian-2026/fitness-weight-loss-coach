@@ -1,0 +1,254 @@
+[
+  {
+    "id": "w-20261026-1",
+    "date": "2026-10-26",
+    "time_of_day": "morning",
+    "weight_kg": 83.2,
+    "bmi": 26.3,
+    "note": "晨起空腹",
+    "created_at": "2026-10-26T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261027-1",
+    "date": "2026-10-27",
+    "time_of_day": "morning",
+    "weight_kg": 83.4,
+    "bmi": 26.3,
+    "note": "晨起空腹",
+    "created_at": "2026-10-27T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261028-1",
+    "date": "2026-10-28",
+    "time_of_day": "morning",
+    "weight_kg": 83.1,
+    "bmi": 26.2,
+    "note": "晨起空腹",
+    "created_at": "2026-10-28T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261029-1",
+    "date": "2026-10-29",
+    "time_of_day": "morning",
+    "weight_kg": 83.3,
+    "bmi": 26.3,
+    "note": "晨起空腹",
+    "created_at": "2026-10-29T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261030-1",
+    "date": "2026-10-30",
+    "time_of_day": "morning",
+    "weight_kg": 83.2,
+    "bmi": 26.3,
+    "note": "晨起空腹",
+    "created_at": "2026-10-30T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261031-1",
+    "date": "2026-10-31",
+    "time_of_day": "morning",
+    "weight_kg": 83.0,
+    "bmi": 26.2,
+    "note": "晨起空腹",
+    "created_at": "2026-10-31T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261101-1",
+    "date": "2026-11-01",
+    "time_of_day": "morning",
+    "weight_kg": 83.1,
+    "bmi": 26.2,
+    "note": "晨起空腹",
+    "created_at": "2026-11-01T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261102-1",
+    "date": "2026-11-02",
+    "time_of_day": "morning",
+    "weight_kg": 82.6,
+    "bmi": 26.1,
+    "note": "晨起空腹",
+    "created_at": "2026-11-02T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261103-1",
+    "date": "2026-11-03",
+    "time_of_day": "morning",
+    "weight_kg": 82.8,
+    "bmi": 26.1,
+    "note": "晨起空腹",
+    "created_at": "2026-11-03T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261104-1",
+    "date": "2026-11-04",
+    "time_of_day": "morning",
+    "weight_kg": 82.5,
+    "bmi": 26.0,
+    "note": "晨起空腹",
+    "created_at": "2026-11-04T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261105-1",
+    "date": "2026-11-05",
+    "time_of_day": "morning",
+    "weight_kg": 82.7,
+    "bmi": 26.1,
+    "note": "晨起空腹",
+    "created_at": "2026-11-05T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261106-1",
+    "date": "2026-11-06",
+    "time_of_day": "morning",
+    "weight_kg": 82.4,
+    "bmi": 26.0,
+    "note": "晨起空腹",
+    "created_at": "2026-11-06T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261107-1",
+    "date": "2026-11-07",
+    "time_of_day": "morning",
+    "weight_kg": 82.6,
+    "bmi": 26.1,
+    "note": "晨起空腹",
+    "created_at": "2026-11-07T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261108-1",
+    "date": "2026-11-08",
+    "time_of_day": "morning",
+    "weight_kg": 82.5,
+    "bmi": 26.0,
+    "note": "晨起空腹",
+    "created_at": "2026-11-08T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261109-1",
+    "date": "2026-11-09",
+    "time_of_day": "morning",
+    "weight_kg": 82.4,
+    "bmi": 26.0,
+    "note": "晨起空腹",
+    "created_at": "2026-11-09T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261110-1",
+    "date": "2026-11-10",
+    "time_of_day": "morning",
+    "weight_kg": 82.5,
+    "bmi": 26.0,
+    "note": "晨起空腹",
+    "created_at": "2026-11-10T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261111-1",
+    "date": "2026-11-11",
+    "time_of_day": "morning",
+    "weight_kg": 82.3,
+    "bmi": 26.0,
+    "note": "晨起空腹",
+    "created_at": "2026-11-11T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261112-1",
+    "date": "2026-11-12",
+    "time_of_day": "morning",
+    "weight_kg": 82.4,
+    "bmi": 26.0,
+    "note": "晨起空腹",
+    "created_at": "2026-11-12T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261113-1",
+    "date": "2026-11-13",
+    "time_of_day": "morning",
+    "weight_kg": 82.3,
+    "bmi": 26.0,
+    "note": "晨起空腹",
+    "created_at": "2026-11-13T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261114-1",
+    "date": "2026-11-14",
+    "time_of_day": "morning",
+    "weight_kg": 82.4,
+    "bmi": 26.0,
+    "note": "晨起空腹",
+    "created_at": "2026-11-14T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261115-1",
+    "date": "2026-11-15",
+    "time_of_day": "morning",
+    "weight_kg": 82.2,
+    "bmi": 25.9,
+    "note": "晨起空腹",
+    "created_at": "2026-11-15T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261116-1",
+    "date": "2026-11-16",
+    "time_of_day": "morning",
+    "weight_kg": 82.3,
+    "bmi": 26.0,
+    "note": "晨起空腹",
+    "created_at": "2026-11-16T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261117-1",
+    "date": "2026-11-17",
+    "time_of_day": "morning",
+    "weight_kg": 82.2,
+    "bmi": 25.9,
+    "note": "晨起空腹",
+    "created_at": "2026-11-17T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261118-1",
+    "date": "2026-11-18",
+    "time_of_day": "morning",
+    "weight_kg": 82.3,
+    "bmi": 26.0,
+    "note": "晨起空腹",
+    "created_at": "2026-11-18T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261119-1",
+    "date": "2026-11-19",
+    "time_of_day": "morning",
+    "weight_kg": 82.2,
+    "bmi": 25.9,
+    "note": "晨起空腹",
+    "created_at": "2026-11-19T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261120-1",
+    "date": "2026-11-20",
+    "time_of_day": "morning",
+    "weight_kg": 82.3,
+    "bmi": 26.0,
+    "note": "晨起空腹",
+    "created_at": "2026-11-20T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261121-1",
+    "date": "2026-11-21",
+    "time_of_day": "morning",
+    "weight_kg": 82.2,
+    "bmi": 25.9,
+    "note": "晨起空腹",
+    "created_at": "2026-11-21T07:10:00+08:00"
+  },
+  {
+    "id": "w-20261122-1",
+    "date": "2026-11-22",
+    "time_of_day": "morning",
+    "weight_kg": 82.2,
+    "bmi": 25.9,
+    "note": "晨起空腹",
+    "created_at": "2026-11-22T07:10:00+08:00"
+  }
+]

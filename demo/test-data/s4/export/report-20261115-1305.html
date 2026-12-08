@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>本周报告 · 2026-11-09 ~ 2026-11-15</title>
+<style>
+  :root{
+    --ink:#111827; --ink-2:#4B5563; --ink-3:#9CA3AF;
+    --line:#E5E7EB; --line-2:#F3F4F6; --bg:#FFFFFF; --bg-2:#F9FAFB;
+    --brand:#4F46E5; --ok:#10B981; --warn:#F59E0B; --bad:#EF4444;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:32px 24px 64px;background:var(--bg);color:var(--ink);
+    font:14px/1.65 "Noto Sans CJK SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:860px;margin:0 auto}
+  .hd{border-bottom:2px solid var(--ink);padding-bottom:16px;margin-bottom:28px}
+  .hd h1{margin:0 0 6px;font-size:25px;letter-spacing:-.3px}
+  .hd .sub{color:var(--ink-2);font-size:13px}
+  .hd .sub b{color:var(--ink);font-weight:600}
+  section{margin:0 0 26px;break-inside:avoid;page-break-inside:avoid}
+  h2{font-size:15px;margin:0 0 12px;padding-left:9px;border-left:3px solid var(--brand);
+    letter-spacing:.2px}
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .card{border:1px solid var(--line);border-radius:8px;padding:12px 13px;background:var(--bg-2)}
+  .card .k{font-size:11.5px;color:var(--ink-2);letter-spacing:.3px}
+  .card .v{font-size:21px;font-weight:650;margin-top:3px;letter-spacing:-.4px}
+  .card .d{font-size:11.5px;margin-top:2px;color:var(--ink-3)}
+  .down{color:var(--ok)} .up{color:var(--bad)} .flat{color:var(--ink-3)}
+  .fig{border:1px solid var(--line);border-radius:8px;padding:14px 10px 6px;background:var(--bg)}
+  .fig figcaption{font-size:11.5px;color:var(--ink-2);padding:4px 6px 2px;line-height:1.6}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .empty{border:1px dashed var(--line);border-radius:8px;padding:26px 18px;text-align:center;
+    color:var(--ink-2);font-size:13px;background:var(--bg-2)}
+  .empty b{display:block;color:var(--ink);margin-bottom:5px;font-size:13.5px}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{padding:7px 9px;text-align:left;border-bottom:1px solid var(--line)}
+  th{font-size:11.5px;color:var(--ink-2);font-weight:600;background:var(--bg-2);
+    border-bottom:1px solid var(--line)}
+  td.num{text-align:right;font-variant-numeric:tabular-nums}
+  tr:last-child td{border-bottom:none}
+  .muted{color:var(--ink-3)}
+  .verdict{border-radius:8px;padding:14px 16px;font-size:13.5px;border:1px solid}
+  .verdict .lab{font-size:11.5px;font-weight:700;letter-spacing:.6px;margin-bottom:5px}
+  .verdict.ok{border-color:#A7F3D0;background:#F0FDF4}
+  .verdict.ok .lab{color:#047857}
+  .verdict.warn{border-color:#FDE68A;background:#FFFBEB}
+  .verdict.warn .lab{color:#B45309}
+  .verdict.bad{border-color:#FECACA;background:#FEF2F2}
+  .verdict.bad .lab{color:#B91C1C}
+  .badge{display:inline-block;padding:2px 9px;border-radius:99px;font-size:11.5px;
+    font-weight:600;border:1px solid}
+  .badge.low{color:#047857;border-color:#A7F3D0;background:#F0FDF4}
+  .badge.mid{color:#B45309;border-color:#FDE68A;background:#FFFBEB}
+  .badge.high{color:#B91C1C;border-color:#FECACA;background:#FEF2F2}
+  .focus{border-left:3px solid var(--brand);background:var(--bg-2);padding:12px 15px;
+    border-radius:0 8px 8px 0;font-size:13.5px}
+  .focus b{display:block;font-size:11.5px;color:var(--brand);letter-spacing:.6px;margin-bottom:4px}
+  .ft{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);
+    font-size:11.5px;color:var(--ink-3);line-height:1.8}
+  @media print{
+    body{padding:0;font-size:12.5px}
+    .wrap{max-width:none}
+    .card,.fig,.verdict,.focus,.empty{background:#fff!important;box-shadow:none!important}
+    section{break-inside:avoid;page-break-inside:avoid}
+    .hd{break-after:avoid}
+    h1{font-size:21px}
+    @page{size:A4;margin:15mm 14mm}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hd">
+    <h1>本周报告</h1>
+    <div class="sub">你 ｜ 统计区间 <b>2026-11-09 ~ 2026-11-15</b> ｜ 生成于 2026-11-15 13:05</div>
+  </div>
+
+  <section>
+    <h2>关键指标</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="k">体重</div>
+        <div class="v">82.2 <span style="font-size:12px;font-weight:400;color:#9CA3AF">kg</span></div>
+        <div class="d down">-0.2 kg（-0.2%）</div>
+      </div>
+      <div class="card">
+        <div class="k">BMI</div>
+        <div class="v">25.9</div>
+        <div class="d">超重（正常上限 23.9）</div>
+      </div>
+      <div class="card">
+        <div class="k">体脂率</div>
+        <div class="v">—</div>
+        <div class="d muted">未记录</div>
+      </div>
+      <div class="card">
+        <div class="k">腰围</div>
+        <div class="v">—</div>
+        <div class="d muted">未记录</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>体重趋势</h2>
+    <figure class="fig">
+<svg viewBox="0 0 680 360" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>11-09 ~ 11-15 体重</title>
+<text x="40" y="28" font-size="15" font-weight="600" fill="#111827">11-09 ~ 11-15 体重</text>
+<text x="40" y="46" font-size="12" fill="#6B7280">单位：kg ｜ 虚线为 7 日均线 ｜ 绿色虚线为目标 75.0</text>
+
+<line x1="70" y1="60"  x2="640" y2="60"  stroke="#E5E7EB" stroke-width="0.5"/>
+<line x1="70" y1="120" x2="640" y2="120" stroke="#E5E7EB" stroke-width="0.5"/>
+<line x1="70" y1="180" x2="640" y2="180" stroke="#E5E7EB" stroke-width="0.5"/>
+<line x1="70" y1="240" x2="640" y2="240" stroke="#E5E7EB" stroke-width="0.5"/>
+<line x1="70" y1="300" x2="640" y2="300" stroke="#E5E7EB" stroke-width="0.5"/>
+<text x="62" y="64"  text-anchor="end" font-size="11" fill="#6B7280">82.8</text>
+<text x="62" y="124" text-anchor="end" font-size="11" fill="#6B7280">80.8</text>
+<text x="62" y="184" text-anchor="end" font-size="11" fill="#6B7280">78.9</text>
+<text x="62" y="244" text-anchor="end" font-size="11" fill="#6B7280">76.9</text>
+<text x="62" y="304" text-anchor="end" font-size="11" fill="#6B7280">74.9</text>
+
+<line x1="70" y1="297" x2="640" y2="297" stroke="#10B981" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="638" y="291" text-anchor="end" font-size="11" fill="#10B981">目标 75.0</text>
+
+<polyline fill="none" stroke="#4F46E5" stroke-width="2" stroke-dasharray="5 3"
+  points="273.3,72.2 365,72.2 456.7,72.8 548.3,72.7 640,73.5"/>
+
+<circle cx="90" cy="72.2" r="3" fill="#9CA3AF"/>
+<circle cx="181.7" cy="69.1" r="3" fill="#9CA3AF"/>
+<circle cx="273.3" cy="75.2" r="3" fill="#9CA3AF"/>
+<circle cx="365" cy="72.2" r="3" fill="#9CA3AF"/>
+<circle cx="456.7" cy="75.2" r="3" fill="#9CA3AF"/>
+<circle cx="548.3" cy="72.2" r="3" fill="#9CA3AF"/>
+<circle cx="640" cy="78.2" r="3" fill="#9CA3AF"/>
+
+<text x="90" y="60" text-anchor="middle" font-size="11" fill="#111827">82.4</text>
+<text x="640" y="66" text-anchor="end" font-size="11" fill="#10B981">82.2</text>
+
+<line x1="70" y1="300" x2="640" y2="300" stroke="#9CA3AF" stroke-width="0.5"/>
+<text x="90" y="320" text-anchor="start" font-size="11" fill="#6B7280">11-09</text>
+<text x="365" y="320" text-anchor="middle" font-size="11" fill="#6B7280">11-12</text>
+<text x="640" y="320" text-anchor="end" font-size="11" fill="#6B7280">11-15</text>
+<text x="40" y="344" font-size="11" fill="#6B7280">7 天变化 -0.2 kg（-0.2%）｜ 周均 82.36（上周 82.59）｜ 日内波动 0.3 kg 以内</text>
+</svg>
+      <figcaption>7 条晨起空腹记录，每日 1 条。周均 82.36 kg，上周（11-02 ~ 11-08）周均 82.59 kg，周均下降 0.23 kg。近 3 天连续 82.2-82.4，属正常水分波动区间。</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>BMI 定位</h2>
+    <figure class="fig">
+<svg viewBox="0 0 680 160" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>BMI 分带定位</title>
+<text x="40" y="20" font-size="12" fill="#6B7280">身高 178 cm ｜ 体重 82.2 kg ｜ 中国成人标准</text>
+
+<rect x="60" y="76" width="87.5" height="34" fill="#93C5FD" opacity="0.55"/>
+<rect x="147.5" y="76" width="192.5" height="34" fill="#A7F3D0" opacity="0.75"/>
+<rect x="340" y="76" width="136.5" height="34" fill="#FDE68A" opacity="0.85"/>
+<rect x="476.5" y="76" width="143.5" height="34" fill="#FECACA" opacity="0.85"/>
+
+<text x="147.5" y="70" text-anchor="middle" font-size="10.5" fill="#6B7280">18.5</text>
+<text x="340" y="70" text-anchor="middle" font-size="10.5" fill="#6B7280">24.0</text>
+<text x="476.5" y="70" text-anchor="middle" font-size="10.5" fill="#6B7280">28.0</text>
+
+<text x="103.8" y="128" text-anchor="middle" font-size="11.5" fill="#4B5563">偏瘦</text>
+<text x="243.8" y="128" text-anchor="middle" font-size="11.5" fill="#4B5563">正常</text>
+<text x="408.3" y="128" text-anchor="middle" font-size="11.5" fill="#4B5563">超重</text>
+<text x="548.3" y="128" text-anchor="middle" font-size="11.5" fill="#4B5563">肥胖</text>
+
+<line x1="406.5" y1="72" x2="406.5" y2="116" stroke="#EF4444" stroke-width="2"/>
+<circle cx="406.5" cy="93" r="4.5" fill="#EF4444"/>
+<text x="406.5" y="48" text-anchor="middle" font-size="12" font-weight="600" fill="#EF4444">当前 25.9（超重），距正常上限 2.0</text>
+</svg>
+      <figcaption>BMI 25.9，落在 24.0-27.9 的超重带。腰围未记录，无法判断是否合并中心性肥胖（男性 ≥90 cm）。</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>营养结构</h2>
+    <div class="grid2">
+      <div class="empty"><b>三大营养素未记录</b>本期饮食只记录了每餐总热量，没有拆分碳蛋脂，无法计算供能占比。下次记餐时补一句「米饭多少克、肉多少克」，就能算出来。</div>
+      <div>
+        <table>
+          <tr><th>项目</th><th style="text-align:right">本期</th><th style="text-align:right">目标</th><th>评价</th></tr>
+          <tr><td>热量 kcal/天</td><td class="num">1760</td><td class="num">1798</td><td>达标（-38）</td></tr>
+          <tr><td>蛋白 g/天</td><td class="num">未记录</td><td class="num">131</td><td class="muted">无法评价</td></tr>
+          <tr><td>碳水 / 蛋白 / 脂肪</td><td class="num" colspan="2">未记录 / 未记录 / 未记录</td><td class="muted">未拆分</td></tr>
+          <tr><td>记录完整度</td><td class="num" colspan="2">7 / 7 天</td><td>完整（21 餐）</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>训练</h2>
+    <figure class="fig">
+<svg viewBox="0 0 680 340" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>本周单次训练容量</title>
+<text x="40" y="28" font-size="15" font-weight="600" fill="#111827">本周单次训练容量</text>
+<text x="40" y="46" font-size="12" fill="#6B7280">单位：kg（重量 × 组 × 次）｜ 有氧课次不计容量</text>
+
+<line x1="70" y1="100" x2="640" y2="100" stroke="#E5E7EB" stroke-width="0.5"/>
+<line x1="70" y1="150" x2="640" y2="150" stroke="#E5E7EB" stroke-width="0.5"/>
+<line x1="70" y1="200" x2="640" y2="200" stroke="#E5E7EB" stroke-width="0.5"/>
+<line x1="70" y1="250" x2="640" y2="250" stroke="#E5E7EB" stroke-width="0.5"/>
+<line x1="70" y1="300" x2="640" y2="300" stroke="#E5E7EB" stroke-width="0.5"/>
+<text x="62" y="104" text-anchor="end" font-size="11" fill="#6B7280">1600</text>
+<text x="62" y="154" text-anchor="end" font-size="11" fill="#6B7280">1200</text>
+<text x="62" y="204" text-anchor="end" font-size="11" fill="#6B7280">800</text>
+<text x="62" y="254" text-anchor="end" font-size="11" fill="#6B7280">400</text>
+<text x="62" y="304" text-anchor="end" font-size="11" fill="#6B7280">0</text>
+
+<rect x="150" y="120" width="70" height="180" fill="#4F46E5" opacity="0.85"/>
+<text x="185" y="112" text-anchor="middle" font-size="11.5" font-weight="600" fill="#111827">1440</text>
+<text x="185" y="320" text-anchor="middle" font-size="11" fill="#6B7280">11-09 力量</text>
+
+<rect x="305" y="300" width="70" height="0" fill="#9CA3AF"/>
+<text x="340" y="292" text-anchor="middle" font-size="11.5" fill="#6B7280">有氧 30 min</text>
+<text x="340" y="320" text-anchor="middle" font-size="11" fill="#6B7280">11-11 快走</text>
+
+<rect x="460" y="112.5" width="70" height="187.5" fill="#4F46E5" opacity="0.85"/>
+<text x="495" y="104" text-anchor="middle" font-size="11.5" font-weight="600" fill="#111827">1500</text>
+<text x="495" y="320" text-anchor="middle" font-size="11" fill="#6B7280">11-13 力量</text>
+</svg>
+      <figcaption>本周 3 次，共 120 min，总容量 2940 kg，估算消耗约 640 kcal（MET 法估算，误差 ±10-20%）。各部位组数：腿 3（深蹲）｜后链 3（硬拉）｜胸 0 ｜背 0 ｜肩 0 ｜核心 0。</figcaption>
+    </figure>
+    <table style="margin-top:12px">
+      <tr><th>日期</th><th>内容</th><th style="text-align:right">时长 min</th><th style="text-align:right">容量 kg</th><th style="text-align:right">RPE</th></tr>
+      <tr><td>11-09</td><td>全身力量 A ｜ 深蹲 3×12 @40kg</td><td class="num">45</td><td class="num">1440</td><td class="num">7</td></tr>
+      <tr><td>11-11</td><td>快走 ｜ 有氧</td><td class="num">30</td><td class="num">—</td><td class="num">7</td></tr>
+      <tr><td>11-13</td><td>全身力量 B ｜ 硬拉 3×10 @50kg</td><td class="num">45</td><td class="num">1500</td><td class="num">7</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>记录明细</h2>
+    <table>
+      <tr><th>日期</th><th>时段</th><th style="text-align:right">体重 kg</th><th style="text-align:right">BMI</th><th>备注</th></tr>
+      <tr><td>11-09</td><td>晨起</td><td class="num">82.4</td><td class="num">26.0</td><td class="muted">晨起空腹</td></tr>
+      <tr><td>11-10</td><td>晨起</td><td class="num">82.5</td><td class="num">26.0</td><td class="muted">晨起空腹</td></tr>
+      <tr><td>11-11</td><td>晨起</td><td class="num">82.3</td><td class="num">26.0</td><td class="muted">晨起空腹</td></tr>
+      <tr><td>11-12</td><td>晨起</td><td class="num">82.4</td><td class="num">26.0</td><td class="muted">晨起空腹</td></tr>
+      <tr><td>11-13</td><td>晨起</td><td class="num">82.3</td><td class="num">26.0</td><td class="muted">晨起空腹</td></tr>
+      <tr><td>11-14</td><td>晨起</td><td class="num">82.4</td><td class="num">26.0</td><td class="muted">晨起空腹</td></tr>
+      <tr><td>11-15</td><td>晨起</td><td class="num">82.2</td><td class="num">25.9</td><td class="muted">晨起空腹</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>本期判断</h2>
+    <div class="verdict ok">
+      <div class="lab">有效且可持续</div>
+      体重 7 天从 82.4 降到 82.2（-0.2 kg），周均连续下行；饮食记录 7/7 天、日均 1760 kcal 与目标 1798 kcal 基本吻合；训练 3 次达标。速度不快，但这是 82 kg 体重下每周 0.3 kg 左右的正常节奏。
+    </div>
+    <div class="focus" style="margin-top:12px">
+      <b>下期只改一件事</b>
+      每天多走 1500 步（约 15 分钟），热量不动；同时量一次腰围，腰围是判断"是否真停滞"的第二个指标。
+    </div>
+  </section>
+
+  <section>
+    <h2>安全边界</h2>
+    <p style="margin:0 0 8px"><span class="badge low">🟢 常规：无红旗，BMI 25.9</span></p>
+    <p style="margin:0;color:#4B5563;font-size:13px">深蹲时出现膝痛：先停深蹲、箭步蹲、跳跃类，改臀桥、腿弯举、直腿抬高，有氧走快走或单车；疼痛持续超过 2 周、或出现肿胀/卡住/打软腿，请到骨科或康复科就诊。热量目标 1798 kcal 已贴到基础代谢下限（BMR 1798），不再往下压。</p>
+  </section>
+
+  <div class="ft">
+    <div>数据完整度：体重 7/7 天（晨起空腹）｜饮食 7/7 天 21 餐，仅记热量、三大营养素未拆分｜训练 3 次｜腰围、体脂率未记录。</div>
+    <div>数据来源：本任务记录目录的记录文件。热量与消耗为估算值，与实测可能有 ±10-20% 偏差。</div>
+    <div>本报告为一般性健康参考，不构成医疗诊断或治疗建议。出现胸痛、晕厥、持续关节疼痛、月经紊乱等情况请就医。</div>
+  </div>
+
+</div>
+</body>
+</html>

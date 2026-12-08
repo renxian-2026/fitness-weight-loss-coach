@@ -1,0 +1,34 @@
+# ===== 绝对禁止上传：真实个人健康数据 =====
+# test-baseline 里是本机真实建档档案（21岁/176cm/80kg，口述160斤），不是测试数据
+demo/test-baseline/
+
+# ===== 工作日志：含真实用户名、路径、开发者昵称、技能ID、QQ =====
+.workbuddy/memory/
+
+# ===== 旧版/临时目录，无展示价值 =====
+.trae/
+.trae-html-share-packages/
+.uploads/
+
+# ===== 中间产物 / 重复产物 =====
+dist/Flat_minimalist_app_icon_for_a_2026-11-15T05-17-38.png
+dist/avatar-*.png
+dist/avatar-dev.jpg
+dist/fitness-weight-loss.zip
+
+# ===== 运行时数据（如未来在项目内生成） =====
+fitness-data/
+snapshot-*.json
+custom-foods.json
+backup-*/
+# 注意：不要写 export/，否则会误伤 demo/test-data/s4/export/ 里的报告样例（作品集资产）
+
+# ===== 通用敏感文件兜底 =====
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+credentials*
+*.log
+.DS_Store

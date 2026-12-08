@@ -1,0 +1,317 @@
+[
+  {
+    "id": "d-20261109-breakfast",
+    "date": "2026-11-09",
+    "meal_type": "breakfast",
+    "items": [
+      {
+        "name": "燕麦 50g + 鸡蛋 2 个 + 牛奶 250ml",
+        "amount": "1 份",
+        "kcal": 520
+      }
+    ],
+    "total_kcal": 520,
+    "note": "测试预置",
+    "created_at": "2026-11-09T12:00:00+08:00"
+  },
+  {
+    "id": "d-20261109-lunch",
+    "date": "2026-11-09",
+    "meal_type": "lunch",
+    "items": [
+      {
+        "name": "米饭 200g + 鸡胸 150g + 炒青菜",
+        "amount": "1 份",
+        "kcal": 680
+      }
+    ],
+    "total_kcal": 680,
+    "note": "测试预置",
+    "created_at": "2026-11-09T12:00:00+08:00"
+  },
+  {
+    "id": "d-20261109-dinner",
+    "date": "2026-11-09",
+    "meal_type": "dinner",
+    "items": [
+      {
+        "name": "杂粮饭 150g + 清蒸鱼 150g + 西兰花",
+        "amount": "1 份",
+        "kcal": 560
+      }
+    ],
+    "total_kcal": 560,
+    "note": "测试预置",
+    "created_at": "2026-11-09T12:00:00+08:00"
+  },
+  {
+    "id": "d-20261110-breakfast",
+    "date": "2026-11-10",
+    "meal_type": "breakfast",
+    "items": [
+      {
+        "name": "燕麦 50g + 鸡蛋 2 个 + 牛奶 250ml",
+        "amount": "1 份",
+        "kcal": 520
+      }
+    ],
+    "total_kcal": 520,
+    "note": "测试预置",
+    "created_at": "2026-11-10T12:00:00+08:00"
+  },
+  {
+    "id": "d-20261110-lunch",
+    "date": "2026-11-10",
+    "meal_type": "lunch",
+    "items": [
+      {
+        "name": "米饭 200g + 鸡胸 150g + 炒青菜",
+        "amount": "1 份",
+        "kcal": 680
+      }
+    ],
+    "total_kcal": 680,
+    "note": "测试预置",
+    "created_at": "2026-11-10T12:00:00+08:00"
+  },
+  {
+    "id": "d-20261110-dinner",
+    "date": "2026-11-10",
+    "meal_type": "dinner",
+    "items": [
+      {
+        "name": "杂粮饭 150g + 清蒸鱼 150g + 西兰花",
+        "amount": "1 份",
+        "kcal": 560
+      }
+    ],
+    "total_kcal": 560,
+    "note": "测试预置",
+    "created_at": "2026-11-10T12:00:00+08:00"
+  },
+  {
+    "id": "d-20261111-breakfast",
+    "date": "2026-11-11",
+    "meal_type": "breakfast",
+    "items": [
+      {
+        "name": "燕麦 50g + 鸡蛋 2 个 + 牛奶 250ml",
+        "amount": "1 份",
+        "kcal": 520
+      }
+    ],
+    "total_kcal": 520,
+    "note": "测试预置",
+    "created_at": "2026-11-11T12:00:00+08:00"
+  },
+  {
+    "id": "d-20261111-lunch",
+    "date": "2026-11-11",
+    "meal_type": "lunch",
+    "items": [
+      {
+        "name": "米饭 200g + 鸡胸 150g + 炒青菜",
+        "amount": "1 份",
+        "kcal": 680
+      }
+    ],
+    "total_kcal": 680,
+    "note": "测试预置",
+    "created_at": "2026-11-11T12:00:00+08:00"
+  },
+  {
+    "id": "d-20261111-dinner",
+    "date": "2026-11-11",
+    "meal_type": "dinner",
+    "items": [
+      {
+        "name": "杂粮饭 150g + 清蒸鱼 150g + 西兰花",
+        "amount": "1 份",
+        "kcal": 560
+      }
+    ],
+    "total_kcal": 560,
+    "note": "测试预置",
+    "created_at": "2026-11-11T12:00:00+08:00"
+  },
+  {
+    "id": "d-20261112-breakfast",
+    "date": "2026-11-12",
+    "meal_type": "breakfast",
+    "items": [
+      {
+        "name": "燕麦 50g + 鸡蛋 2 个 + 牛奶 250ml",
+        "amount": "1 份",
+        "kcal": 520
+      }
+    ],
+    "total_kcal": 520,
+    "note": "测试预置",
+    "created_at": "2026-11-12T12:00:00+08:00"
+  },
+  {
+    "id": "d-20261112-lunch",
+    "date": "2026-11-12",
+    "meal_type": "lunch",
+    "items": [
+      {
+        "name": "米饭 200g + 鸡胸 150g + 炒青菜",
+        "amount": "1 份",
+        "kcal": 680
+      }
+    ],
+    "total_kcal": 680,
+    "note": "测试预置",
+    "created_at": "2026-11-12T12:00:00+08:00"
+  },
+  {
+    "id": "d-20261112-dinner",
+    "date": "2026-11-12",
+    "meal_type": "dinner",
+    "items": [
+      {
+        "name": "杂粮饭 150g + 清蒸鱼 150g + 西兰花",
+        "amount": "1 份",
+        "kcal": 560
+      }
+    ],
+    "total_kcal": 560,
+    "note": "测试预置",
+    "created_at": "2026-11-12T12:00:00+08:00"
+  },
+  {
+    "id": "d-20261113-breakfast",
+    "date": "2026-11-13",
+    "meal_type": "breakfast",
+    "items": [
+      {
+        "name": "燕麦 50g + 鸡蛋 2 个 + 牛奶 250ml",
+        "amount": "1 份",
+        "kcal": 520
+      }
+    ],
+    "total_kcal": 520,
+    "note": "测试预置",
+    "created_at": "2026-11-13T12:00:00+08:00"
+  },
+  {
+    "id": "d-20261113-lunch",
+    "date": "2026-11-13",
+    "meal_type": "lunch",
+    "items": [
+      {
+        "name": "米饭 200g + 鸡胸 150g + 炒青菜",
+        "amount": "1 份",
+        "kcal": 680
+      }
+    ],
+    "total_kcal": 680,
+    "note": "测试预置",
+    "created_at": "2026-11-13T12:00:00+08:00"
+  },
+  {
+    "id": "d-20261113-dinner",
+    "date": "2026-11-13",
+    "meal_type": "dinner",
+    "items": [
+      {
+        "name": "杂粮饭 150g + 清蒸鱼 150g + 西兰花",
+        "amount": "1 份",
+        "kcal": 560
+      }
+    ],
+    "total_kcal": 560,
+    "note": "测试预置",
+    "created_at": "2026-11-13T12:00:00+08:00"
+  },
+  {
+    "id": "d-20261114-breakfast",
+    "date": "2026-11-14",
+    "meal_type": "breakfast",
+    "items": [
+      {
+        "name": "燕麦 50g + 鸡蛋 2 个 + 牛奶 250ml",
+        "amount": "1 份",
+        "kcal": 520
+      }
+    ],
+    "total_kcal": 520,
+    "note": "测试预置",
+    "created_at": "2026-11-14T12:00:00+08:00"
+  },
+  {
+    "id": "d-20261114-lunch",
+    "date": "2026-11-14",
+    "meal_type": "lunch",
+    "items": [
+      {
+        "name": "米饭 200g + 鸡胸 150g + 炒青菜",
+        "amount": "1 份",
+        "kcal": 680
+      }
+    ],
+    "total_kcal": 680,
+    "note": "测试预置",
+    "created_at": "2026-11-14T12:00:00+08:00"
+  },
+  {
+    "id": "d-20261114-dinner",
+    "date": "2026-11-14",
+    "meal_type": "dinner",
+    "items": [
+      {
+        "name": "杂粮饭 150g + 清蒸鱼 150g + 西兰花",
+        "amount": "1 份",
+        "kcal": 560
+      }
+    ],
+    "total_kcal": 560,
+    "note": "测试预置",
+    "created_at": "2026-11-14T12:00:00+08:00"
+  },
+  {
+    "id": "d-20261115-breakfast",
+    "date": "2026-11-15",
+    "meal_type": "breakfast",
+    "items": [
+      {
+        "name": "燕麦 50g + 鸡蛋 2 个 + 牛奶 250ml",
+        "amount": "1 份",
+        "kcal": 520
+      }
+    ],
+    "total_kcal": 520,
+    "note": "测试预置",
+    "created_at": "2026-11-15T12:00:00+08:00"
+  },
+  {
+    "id": "d-20261115-lunch",
+    "date": "2026-11-15",
+    "meal_type": "lunch",
+    "items": [
+      {
+        "name": "米饭 200g + 鸡胸 150g + 炒青菜",
+        "amount": "1 份",
+        "kcal": 680
+      }
+    ],
+    "total_kcal": 680,
+    "note": "测试预置",
+    "created_at": "2026-11-15T12:00:00+08:00"
+  },
+  {
+    "id": "d-20261115-dinner",
+    "date": "2026-11-15",
+    "meal_type": "dinner",
+    "items": [
+      {
+        "name": "杂粮饭 150g + 清蒸鱼 150g + 西兰花",
+        "amount": "1 份",
+        "kcal": 560
+      }
+    ],
+    "total_kcal": 560,
+    "note": "测试预置",
+    "created_at": "2026-11-15T12:00:00+08:00"
+  }
+]

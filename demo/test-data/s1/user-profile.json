@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-15T13:03:00+08:00",
+  "updated_at": "2026-11-15T13:12:00+08:00",
+  "disclaimer_accepted": false,
+  "demographics": {
+    "age": 28,
+    "gender": "male",
+    "height_cm": 178,
+    "weight_kg": 82,
+    "waist_cm": null,
+    "occupation_type": "sedentary"
+  },
+  "physiology": {
+    "fitness_level": "beginner",
+    "resting_hr": null,
+    "body_fat_pct": null,
+    "injuries": [],
+    "chronic_conditions": [],
+    "allergies": [],
+    "diet_restrictions": []
+  },
+  "behavior": {
+    "activity_level": "sedentary",
+    "exercise_preferences": [],
+    "equipment_available": ["哑铃"],
+    "preferred_time": null,
+    "weekly_available_min": 120,
+    "recent_rpe": null
+  },
+  "psychology": {
+    "goal": "fat_loss",
+    "target_weight_kg": 75,
+    "goal_deadline": null,
+    "motivation_type": null,
+    "risk_preference": "conservative"
+  },
+  "derived": {
+    "bmi": 25.9,
+    "bmi_category": "超重",
+    "bmr": 1798,
+    "tdee": 2158,
+    "daily_calorie_target": 1798,
+    "protein_g": 131,
+    "fat_g": 66,
+    "carb_g": 170,
+    "hr_max": 192,
+    "hr_target_range": null
+  },
+  "meta": {
+    "user_segment": "减脂小白",
+    "risk_level": "🟢 常规",
+    "session_count": 1,
+    "notes": "久坐办公室，居家哑铃训练，目标 82→75kg；无旧伤；缺静息心率，强度用 RPE 表达。热量按 BMR 触底（②约束），17.5% 缺口算得 1780 < BMR 1798，故取 1798。"
+  },
+  "reminder_settings": {
+    "weight_reminder": null,
+    "meal_reminders": { "breakfast": null, "lunch": null, "dinner": null }
+  }
+}
